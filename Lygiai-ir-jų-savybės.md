@@ -17,11 +17,11 @@ Prieš kiekvieną tarpinę stotelę stovi užrakinti vartai. Jiems atrakinti rei
 ## Raktai
 
 Tai objektai, leidžiantys žaidėjams atsirakinti vartus, vedančius į sekantį ruožą. Priklausomai nuo vartų, kuriuos gali atrakinti bet koks vienas raktas, galima išskirti 5 raktų tipus:
-1. Baltasis (tekstūra jis panašus į geltoną raktą, bet jį galima nuo jo atskirti dėl didesnio geltonos spalvos sodrumo geltoname rakte)
-1. Mėlynasis
-1. Raudonasis
-1. Geltonasis
-1. Žaliasis
+1. **Baltasis** (tekstūra jis panašus į geltoną raktą, bet jį galima nuo jo atskirti dėl didesnio geltonos spalvos sodrumo geltoname rakte)
+1. **Mėlynasis**
+1. **Raudonasis**
+1. **Geltonasis**
+1. **Žaliasis**
 
 Rakto turėjimas ar neturėjimas indikuojamas kairiajame apatiniame kampe esančių pranešimų.
 
