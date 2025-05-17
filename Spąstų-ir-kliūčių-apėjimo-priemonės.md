@@ -67,3 +67,11 @@ Platformos sukimasis gali stumti žaidėją, todėl patariama vengti jos kūrimo
 Iš karto po sukūrimo platforma labai trumpą laiką yra „vaiduokliniame“ rėžime. Po pirmojo perėjimo į „įprastą“ rėžimą ji po **1,5 sekundės** pereina į „vaiduoklinį“ rėžimą. Dar po **1,5 sekundės** perėjusi į „įprastą“ rėžimą, platforma visą savo gyvavimo laiką **1,5 sekundės intervalais** keičia savo veikimo rėžimą priešingu.
 
 **_SVARBU!_** Dėl rėžimų kaitos galimas netinkamo naudojimo atvejis, kai ant žemės stovintis žaidėjas platformą sukuria erdvėje, kurioje jis pats stovi. Platformai perėjus į „įprastą“ rėžimą, žaidėjas įstrigs žemėje ir iš ten galės ištrūkti tik perkrovęs platformų šautuvą, nes net ir platformai esant „vaiduokliniame“ rėžime žaidėjas lieka įstrigęs žemėje.
+
+## Ypatingosios galios
+
+Kai kuriuose ruožuose randami ypatingųjų galių suteikiantys objektai. Sąlytis su jais žaidėjui **5 sekundes** leidžia naudotis tam tikra ypatingaja galia. Žaidime sutinkami dviejų tipų ypatingųjų galių objektai:
+1. **Dvigubo šuolio** ypatingoji galia leidžia žaidėjui du kartus iš eilės pašokti į viršų (t.y. pirmą kartą atsispiriant nuo žemės, antrą kartą jau esant ore).
+1. **Sieninio šuolio** ypatingoji galia leidžia žaidėjui traktuoti sienas kaip papildomus atramos taškus. Kadangi atramos taško buvimas yra vienintelė ir pakankama sąlyga, leidžianti žaidėjui pašokti, tai suteikia žaidėjui galimybę siena „kopti“ į viršų.
+
+Ypatingųjų galių turėjimo trukmę leidžia sekti apatiniame dešiniajame kampe esantys trukmės pranešimai.
