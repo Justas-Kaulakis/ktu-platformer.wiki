@@ -9,7 +9,6 @@ Platformų šautuvas žaidėjui bus reikalingas visuose kiekvieno lygio ruožuos
 ## Platformų šautuvas
 
 ![Gun](https://i.postimg.cc/G2VBNtPK/Gun.png)
-![Gun2](https://i.postimg.cc/G2VBNtPK/Gun.png)
 
 Jis veikia panašiai kaip ir tikroviškas šautuvas, tik vietoje kulkų jis iššauna platformas. Kadangi žaidimo eigoje susiduriama su įvairių pobūdžių spąstais ir kliūtimis, taip sukurtos platformos taipogi skirsis paskirtimi bei gyvavimo trukme (jeigu yra laikinos).
 
@@ -29,9 +28,13 @@ Visos sutinkamos platformų rūšys ir kiekvienos iš jų specifika aprašytos s
 
 ### Dingstanti platforma
 
+![Breakable](https://i.postimg.cc/YCYxxKHT/Breakable.png)
+
 Šios platformos neveikia traukos jėga – ji visą savo gyvavimo laiką išliks erdvėje, kurioje ji ir buvo sukurta. Kaip ir byloja pavadinimas, po tam tikro laiko ši platforma dingsta. Dėl šios priežasties ruožuose, kuriuose suteikiamos dingstančios platformos, žaidėjui rekomenduojama iš anksto susiplanuoti savo maršrutą ir kuo galima daugiau platformos gyvavimo laiko išnaudoti prasmingai.
 
 ### Krentančioji platforma
+
+![Gravity](https://i.postimg.cc/wBzQffxM/gravity.png)
 
 Ši platforma yra veikiama traukos jėgos. Po sukūrimo ji krenta tol, kol pasiekia žemę (arba kokio nors spąsto paviršių). Ant žemės atsidūrusi platforma daugiau jokių papildomų judesių neatlieka ir gyvuoja tol, kol žaidėjas miršta arba perkrauna platformų šautuvą.
 
@@ -42,6 +45,8 @@ Papildomai galima išskirti šiuos du platformos netinkamo sukūrimo atvejus:
 Rekomenduojame nesudaryti sąlygų viršuje išvardintiems atvejams įvykti, nes žaidimo eigoje nėra ruožų, kur tai pravers.
 
 ### Batuto platforma
+
+![Trampoline](https://i.postimg.cc/LX6BRJ1M/Trampoline.png)
 
 Šiai platformai nėra būdingas nei jautrumas traukos jėgai, nei gyvavimo laiko apribojimas. Kiekvieno sąlyčio su platformos viršutinėje dalyje esančia raudonos spalvos sritimi metu žaidėjas tam tikru atstumu yra nusviedžiamas nuo platformos – kaip ir šokinėjant ant tikroviško batuto.
 
