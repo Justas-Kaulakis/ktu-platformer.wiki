@@ -36,3 +36,5 @@ Rakto turėjimas ar neturėjimas indikuojamas kairiajame apatiniame kampe esanč
 Šie objektai yra kiekvieno lygio palaima – perėjimas į sekantį lygį reiškia, jog žaidėjas yra 1 lygiu arčiau pabėgimo iš požeminio kalėjimo.
 
 Lygio pabaigos portalai svarbumu neatsilieka nuo vartų, nes abiem atvejais priimta, jog erzinančių spąstų prie pat vartų ar lygio pabaigos portalų neturėtų būti.
+
+![Portal](https://i.postimg.cc/ZRYVw7YZ/portal.png)
