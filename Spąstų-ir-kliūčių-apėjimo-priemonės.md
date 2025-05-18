@@ -9,6 +9,7 @@ Platformų šautuvas žaidėjui bus reikalingas visuose kiekvieno lygio ruožuos
 ## Platformų šautuvas
 
 ![Gun](https://i.postimg.cc/G2VBNtPK/Gun.png)
+![Gun2](https://i.postimg.cc/G2VBNtPK/Gun.png)
 
 Jis veikia panašiai kaip ir tikroviškas šautuvas, tik vietoje kulkų jis iššauna platformas. Kadangi žaidimo eigoje susiduriama su įvairių pobūdžių spąstais ir kliūtimis, taip sukurtos platformos taipogi skirsis paskirtimi bei gyvavimo trukme (jeigu yra laikinos).
 
