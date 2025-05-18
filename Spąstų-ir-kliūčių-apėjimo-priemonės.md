@@ -10,13 +10,15 @@ Platformų šautuvas žaidėjui bus reikalingas visuose kiekvieno lygio ruožuos
 
 Jis veikia panašiai kaip ir tikroviškas šautuvas, tik vietoje kulkų jis iššauna platformas. Kadangi žaidimo eigoje susiduriama su įvairių pobūdžių spąstais ir kliūtimis, taip sukurtos platformos taipogi skirsis paskirtimi bei gyvavimo trukme (jeigu yra laikinos).
 
+**_SVARBU!_** Kuriamų platformų posūkio kampus esant tam tikrai posūkio kampo reikšmei galima matyti laikant dešinįjį pelės klavišą ant tuščios erdvės.
+
 Bet kuriame lygio ruože žaidėjas galės iššauti daugiausiai 3 skirtingų tipų platformas. Žaidimo balanso sumetimais platformų tipus žaidėjui išrenka tolimiausias jo pasiektas kontrolinis punktas (pavyzdžiui, gali būti lygio ruožų, kuriuos žaidėjas gali labai lengvai pereiti panaudojęs vienas ar kitas platformas).
 
-**SVARBU!** Tam tikram lygio ruožui pereiti kontroliniai punktai suteikia ribotą skaičių platformų. Šis skaičius yra bendras visoms tuo metu turimoms platformų rūšims. Sėkmingam ruožo perėjimui patartina kuo įmanoma labiau tausoti šį skaičių (pavyzdžiui, gali būti atvejų, kai žaidėjas išnaudoja visas vieno tipo platformas vienoje lygio ruožo dalyje, o sekančiai nieko neturėti; taip pat gali pasitaikyti atvejų, kai turimų platformų nepakanka pasiekti sekančiam kontroliniam punktui).
+**_SVARBU!_** Tam tikram lygio ruožui pereiti kontroliniai punktai suteikia ribotą skaičių platformų. Šis skaičius yra bendras visoms tuo metu turimoms platformų rūšims. Sėkmingam ruožo perėjimui patartina kuo įmanoma labiau tausoti šį skaičių (pavyzdžiui, gali būti atvejų, kai žaidėjas išnaudoja visas vieno tipo platformas vienoje lygio ruožo dalyje, o sekančiai nieko neturėti; taip pat gali pasitaikyti atvejų, kai turimų platformų nepakanka pasiekti sekančiam kontroliniam punktui).
 
 Jeigu žaidėjas mano, jog jam reikia iš naujo bandyti pereiti ruožą (baigėsi šoviniai arba jų nepakako), jis gali perkrauti platformų šautuvą. Po perkrovimo žaidėjas sugrįš į paskutinį pasiektą kontrolinį punktą ir iš naujo turės pereiti iki tol pereitas ruožo kliūtis.
 
-**SVARBU!** Perkrovimo metu dingsta _**visos**_ anksčiau žaidėjo sukurtos platformos. Bet kokie bandymai „gudrauti“ (pvz. platformų kūrimas tam tikrose vietose tikintis, jog po prisikėlimo jos išliks ten pat) yra bereikalingas laiko švaistymas!
+**_SVARBU!_** Perkrovimo metu dingsta **visos** anksčiau žaidėjo sukurtos platformos. Bet kokie bandymai „gudrauti“ (pvz. platformų kūrimas tam tikrose vietose tikintis, jog po prisikėlimo jos išliks ten pat) yra bereikalingas laiko švaistymas!
 
 Visos sutinkamos platformų rūšys ir kiekvienos iš jų specifika aprašytos skiltyje "Platformų rūšys".
 
