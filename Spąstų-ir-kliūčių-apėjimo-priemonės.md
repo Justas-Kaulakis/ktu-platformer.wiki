@@ -75,6 +75,7 @@ Platformos sukimasis gali stumti žaidėją, todėl patariama vengti jos kūrimo
 ### Mirguliuojanti platforma
 
 ![Flicker](https://i.postimg.cc/6pJrqjvc/Flicker.png)
+![Flicker2](https://i.postimg.cc/Z5Sw2KVJ/Flicker2.png)
 
 Šiai platformai nėra būdingas nei jautrumas traukos jėgai, nei gyvavimo laiko apribojimas. Platforma veikia dviem skirtingais rėžimais:
 1. **„Įprastas“ rėžimas** – platforma turi apčiuopiamą pavidalą (t.y. žaidėjas ant jos gali stovėti ir į ją įsitrenkti lyg į kliūtį).
