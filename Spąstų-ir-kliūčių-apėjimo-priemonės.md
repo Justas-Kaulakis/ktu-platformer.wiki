@@ -54,6 +54,8 @@ Platformos padėjimo kryptį galima valdyti prieš jos sukūrimą norimą skaič
 
 ### Greitėjimo platforma
 
+![Velocity](https://i.postimg.cc/tCVdXQY7/Velocity.png)
+
 Šiai platformai nėra būdingas nei jautrumas traukos jėgai, nei gyvavimo laiko apribojimas. Skirtingai nei kitos platformos, greitėjimo platforma yra tarsi „vaiduoklis“ (**_SVARBU!_** Šiuo atveju žaidėjas vis tiek gali būti paveiktas platformos suteikiamų efektų) – žaidėjas gali kiaurai per ją pereiti.
 
 Sąlytis su platformos užimama erdve padidina žaidėjo horizontalųjį ir vertikalųjį greičius. Horizontalusis žaidėjo greitis padidėja **4 kartus**, vertikalusis – **1,5 karto**.
@@ -64,11 +66,15 @@ Platformai galioja _Rotate_ klavišo sukelti posūkiai. Žaidėjo greičių didi
 
 ### Sukimosi platforma
 
+![Rotate](https://i.postimg.cc/bwxQtx0h/Rotate.png)
+
 Šiai platformai nėra būdingas nei jautrumas traukos jėgai, nei gyvavimo laiko apribojimas. Po sukūrimo platforma nuolat sukasi pagal laikrodžio rodyklę.
 
 Platformos sukimasis gali stumti žaidėją, todėl patariama vengti jos kūrimo tais pačiais atvejais, kaip ir krentančiosios platformos.
 
 ### Mirguliuojanti platforma
+
+![Flicker](https://i.postimg.cc/6pJrqjvc/Flicker.png)
 
 Šiai platformai nėra būdingas nei jautrumas traukos jėgai, nei gyvavimo laiko apribojimas. Platforma veikia dviem skirtingais rėžimais:
 1. **„Įprastas“ rėžimas** – platforma turi apčiuopiamą pavidalą (t.y. žaidėjas ant jos gali stovėti ir į ją įsitrenkti lyg į kliūtį).
