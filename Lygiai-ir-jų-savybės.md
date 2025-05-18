@@ -10,6 +10,8 @@ Nors lygiuose kontrolinių punktų skaičius skiriasi, kiekvienas iš jų turi b
 
 Kol žaidėjas nėra pasiekęs tam tikro kontrolinio punkto, tol minėtas punktas yra „neaktyvus“. Vos tik tai įvyksta, punktas yra „aktyvuojamas“ – atmetant naujų įrankių suteikimą, tai yra indikuojama užsidegusios kontrolinio punkto šviesos. Nuo suaktyvinimo akimirkos tam tikras punktas tampa nauja žaidėjo prisikėlimo vieta po mirties ar platformų šautuvo perkrovimo.
 
+![Checkpoint](https://i.postimg.cc/XNGDmPc7/Checkpoint.png)
+
 ## Vartai
 
 Prieš kiekvieną tarpinę stotelę stovi užrakinti vartai. Jiems atrakinti reikalingas tam tikros spalvos raktas. Vartų rakto objektas randamas lygio ruožo metu įveikiant kliūtis, „sergėjančias“ raktą. Kad raktą būtų galima panaudoti, žaidėjas turi ne tik rasti ir pasiimti rakto objektą, bet ir be mirčių ar platformų šautuvo perkrovimų susiliesti su vartais. Tam įvykus vartai yra atrakinami, o pats žaidėjas gali netrukdomai pereiti į kitą vartų pusę (kur yra kontrolinis punktas).
