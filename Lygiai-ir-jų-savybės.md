@@ -11,6 +11,7 @@ Nors lygiuose kontrolinių punktų skaičius skiriasi, kiekvienas iš jų turi b
 Kol žaidėjas nėra pasiekęs tam tikro kontrolinio punkto, tol minėtas punktas yra „neaktyvus“. Vos tik tai įvyksta, punktas yra „aktyvuojamas“ – atmetant naujų įrankių suteikimą, tai yra indikuojama užsidegusios kontrolinio punkto šviesos. Nuo suaktyvinimo akimirkos tam tikras punktas tampa nauja žaidėjo prisikėlimo vieta po mirties ar platformų šautuvo perkrovimo.
 
 ![Checkpoint](https://i.postimg.cc/XNGDmPc7/Checkpoint.png)
+![Checkpoint2](https://i.postimg.cc/J798yZ4K/Checkpoint2.png)
 
 ## Vartai
 
