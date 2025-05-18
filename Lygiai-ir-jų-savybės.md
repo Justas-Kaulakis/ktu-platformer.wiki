@@ -14,6 +14,8 @@ Kol žaidėjas nėra pasiekęs tam tikro kontrolinio punkto, tol minėtas punkta
 
 Prieš kiekvieną tarpinę stotelę stovi užrakinti vartai. Jiems atrakinti reikalingas tam tikros spalvos raktas. Vartų rakto objektas randamas lygio ruožo metu įveikiant kliūtis, „sergėjančias“ raktą. Kad raktą būtų galima panaudoti, žaidėjas turi ne tik rasti ir pasiimti rakto objektą, bet ir be mirčių ar platformų šautuvo perkrovimų susiliesti su vartais. Tam įvykus vartai yra atrakinami, o pats žaidėjas gali netrukdomai pereiti į kitą vartų pusę (kur yra kontrolinis punktas).
 
+![Gate](https://i.postimg.cc/wjcBLfSV/gate.png)
+
 ## Raktai
 
 Tai objektai, leidžiantys žaidėjams atsirakinti vartus, vedančius į sekantį ruožą. Priklausomai nuo vartų, kuriuos gali atrakinti bet koks vienas raktas, galima išskirti 5 raktų tipus:
@@ -22,6 +24,8 @@ Tai objektai, leidžiantys žaidėjams atsirakinti vartus, vedančius į sekant�
 1. **Raudonasis**
 1. **Geltonasis**
 1. **Žaliasis**
+
+![Key](https://i.postimg.cc/zBk4BHvD/Key.png)
 
 Rakto turėjimas ar neturėjimas indikuojamas kairiajame apatiniame kampe esančių pranešimų.
 
