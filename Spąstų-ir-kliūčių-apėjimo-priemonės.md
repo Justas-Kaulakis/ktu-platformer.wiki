@@ -89,6 +89,11 @@ Iš karto po sukūrimo platforma labai trumpą laiką yra „vaiduokliniame“ r
 
 Kai kuriuose ruožuose randami ypatingųjų galių suteikiantys objektai. Sąlytis su jais žaidėjui **5 sekundes** leidžia naudotis tam tikra ypatingaja galia. Žaidime sutinkami dviejų tipų ypatingųjų galių objektai:
 1. **Dvigubo šuolio** ypatingoji galia leidžia žaidėjui du kartus iš eilės pašokti į viršų (t.y. pirmą kartą atsispiriant nuo žemės, antrą kartą jau esant ore).
+
+![Double](https://i.postimg.cc/pd95BKzr/Double.png)
+
 1. **Sieninio šuolio** ypatingoji galia leidžia žaidėjui traktuoti sienas kaip papildomus atramos taškus. Kadangi atramos taško buvimas yra vienintelė ir pakankama sąlyga, leidžianti žaidėjui pašokti, tai suteikia žaidėjui galimybę siena „kopti“ į viršų.
+
+![Wall](https://i.postimg.cc/qqGN7wVb/Wall.png)
 
 Ypatingųjų galių turėjimo trukmę leidžia sekti apatiniame dešiniajame kampe esantys trukmės pranešimai.
