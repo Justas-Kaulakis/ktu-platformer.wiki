@@ -2,6 +2,8 @@
 
 Lygiai – erdvės, kuriose ir vyksta visas žaidimo veiksmas, savo dizainu primenančios požeminius kalėjimus (būtent iš šito principo ir kildinamas žaidimo pavadinimas). Svarbiausias žaidėjo tikslas kiekviename lygyje – iš jo pabėgti. Tai padaryti padeda ne tik tam tikslui suteikiamos pagalbinės priemonės tiek žaidėjo aksesuaro, tiek lygyje esančio objekto pavidalais, bet ir kontrolinių punktų, skiriančių žaidėjui skirtingų tipų platformas ir tam tikrą bendrą jų skaičių bei saugančių žaidėjo pažangą iki tam tikros vietos, gausa.
 
+Žaidime iš viso egzistuoja **4 lygiai** – po vieną kiekvienam kūrėjui.
+
 ## Kontrolinis punktas (angl. _checkpoint_)
 
 Tai tarpinė stotelė, kurioje žaidėjas pažymi, jog perėjo prieš jį buvusias kliūtis, ir gauna kitai sričiai pereiti reikalingus įrankius. Be to, žaidėjo atributai (platformų skaičius ir gyvybės) yra atstatomi į maksimalias reikšmes.
