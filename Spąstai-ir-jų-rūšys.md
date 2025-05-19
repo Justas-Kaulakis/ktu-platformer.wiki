@@ -34,13 +34,13 @@ Spąstų sukeliama žala ir žalojimo sąlygos tapačios spygliams.
 
 ### Lava lašantys vamzdžiai
 
-Tai vamzdis iš kurio kas tam tikrą intervalą (pvz.: **3 sekundes**) kapsi lavos lašai, kuriuos palietus, žaidėjas sužalojimas (pvz.: **1 gyvybės taškas**).
+Iš spąsto tam tikrais laiko intervalais (pavyzdžiui, **3 sekundes**; priešingai nei kitų spąstų atveju, šie intervalai gali kiekviename lygyje skirtis) kapsi lavos lašai. Sąlyčio su šiais lašais metu žaidėjas sužalojamas (pavyzdžiui, nusiima **1 gyvybę**; daroma žala kiekviename lygyje gali skirtis).
 
 ![image](https://github.com/user-attachments/assets/bd63a34b-29a2-4797-9c84-cfb0905a9d78)
 
 
 ### Ugnies kolona
 
-Tai dar vieni ugnies spąstai, kurie tam tikra laiką leidžia pavojingą ugnies liepsną, po to tam tikrą intervalą būną išjungti.
+Spąstas kas **2 sekundes** keičia būseną iš aktyvios į neaktyvią. Aktyvumo laikotarpiu kas **1 sekundę** sąlyčio su žaidėju metu daro **2 gyvybes** žalos.
 
 ![image](https://github.com/user-attachments/assets/9b74b863-5a80-4f57-9dda-d56289588ed1)
